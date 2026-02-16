@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Greenwood Academy | Official Portal</title>
+    
+    <link rel="icon" href="https://img.icons8.com/emoji/48/school-emoji.png" type="image/x-icon">
+    
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+
+    <header>
+        <h1 id="main-title">Greenwood Academy</h1>
+        <p id="greeting">Welcome to our digital campus!</p>
+        <a href="about.html" class="btn-info">Technical Details & Description</a>
+    </header>
+
+    <nav>
+        <ul id="main-nav">
+            <li><a href="#" class="construct-link">About</a></li>
+            <li><a href="#" class="construct-link">Schedule</a></li>
+            <li><a href="#" class="construct-link">Enrollment</a></li>
+            <li><button id="theme-toggle">Toggle Dark Mode</button></li>
+        </ul>
+    </nav>
+
+    <div id="status-message"></div>
+
+    <main>
+        <section id="about-content">
+            <h2>Our Mission</h2>
+            <div class="flex-container">
+                <p>We provide a dynamic learning environment using the latest web technologies. Our students master <strong>HTML5, CSS, and JavaScript</strong> to build the future.</p>
+                <img src="https://blenderartists.org/uploads/default/original/4X/e/4/f/e4f3aa9681cb6d366801d3d9c07b83d1db5a0d05.png" alt="School Campus" class="school-img">
+            </div>
+        </section>
+
+        <section id="academics">
+            <h2>Weekly Schedule</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Time</th>
+                        <th>Subject</th>
+                        <th>Room</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>08:00 AM</td><td>Computer Science</td><td>Lab 101</td></tr>
+                    <tr><td>10:00 AM</td><td>Web Design (CSS)</td><td>Lab 104</td></tr>
+                    <tr><td>01:00 PM</td><td>Mathematics</td><td>Room 302</td></tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="contact">
+            <h2>Student Inquiry Form</h2>
+            <form id="enrollmentForm">
+                <div class="form-group">
+                    <label>Full Name:</label>
+                    <input type="text" id="studentName" required>
+                </div>
+                <div class="form-group">
+                    <label>Interested Course:</label>
+                    <select id="course">
+                        <option value="web">Web Development</option>
+                        <option value="ds">Data Science</option>
+                        <option value="ui">UI/UX Design</option>
+                    </select>
+                </div>
+                <button type="submit" id="submitBtn">Submit Application</button>
+            </form>
+            <div id="feedback"></div>
+        </section>
+
+        
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Greenwood Academy | Created by Lynette Musakwa</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
