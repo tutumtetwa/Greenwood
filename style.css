@@ -198,6 +198,32 @@ footer {
     font-style: italic;
 }
 
+.docs-card.highlighted {
+    border-left: 8px solid #ffc107; /* Gold accent to show importance */
+    background: #fffdf5;
+}
+
+.docs-card.highlighted h2 {
+    color: #856404;
+}
+
+/* Ensure images and containers follow the full-width rule */
+#about-content {
+    padding: 25px;
+    overflow: hidden;
+    position: relative;
+}
+
+.full-img-container {
+    margin: 25px -25px -25px -25px;
+}
+
+.school-img-full {
+    width: 100%;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
 /* Dark Mode support for Docs */
 .dark-theme .docs-card { background: #2d2d2d; border-color: #444; }
 .dark-theme .tech-item { background: #3d3d3d; }
